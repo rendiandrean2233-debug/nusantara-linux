@@ -1,5 +1,11 @@
 # Nusantara Linux
 
+# 📥 Download ISO
+
+👉 **[Download Nusantara-Linux-24.04.5-amd64.iso (5,8 GB)](https://drive.google.com/file/d/1Ds3l3JUqpFhQW883R1mDIIuGKwt--A54/view?usp=drive_link)**
+
+---
+
 Proyek ini membuat ISO desktop Nusantara Linux berbasis Ubuntu 24.04 LTS.
 
 ## Hasil
